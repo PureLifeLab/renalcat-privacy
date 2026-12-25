@@ -24,9 +24,16 @@
       .contact, .footer { border-color: #38383a; }
       a { color: #45C9B9; }
     }
+
+    .langs { display: flex; flex-wrap: wrap; gap: 0.4rem 0.6rem; justify-content: center; margin: 0 0 1.5rem; font-size: 0.85rem; }
+    .langs a { color: #6e6e73; text-decoration: none; }
+    .langs a:hover { color: #0F766D; text-decoration: underline; }
+    .langs span.cur { color: #0F766D; font-weight: 600; }
+    @media (prefers-color-scheme: dark) { .langs a { color: #a1a1a6; } .langs a:hover { color: #45C9B9; } .langs span.cur { color: #45C9B9; } }
   </style>
 </head>
 <body>
+  <nav class="langs" aria-label="Language"><a href="support-zh-Hans.html" lang="zh-Hans">简体中文</a> · <span class="cur" aria-current="page">中文 · English</span> · <a href="support-de.html" lang="de">Deutsch</a> · <a href="support-fr.html" lang="fr">Français</a> · <a href="support-ja.html" lang="ja">日本語</a> · <a href="support-ko.html" lang="ko">한국어</a> · <a href="support-ar.html" lang="ar">العربية</a> · <a href="support-es.html" lang="es">Español</a> · <a href="support-pt-BR.html" lang="pt-BR">Português</a></nav>
   <h1>PurrKeep 支持</h1>
   <h2>PurrKeep Support</h2>
 

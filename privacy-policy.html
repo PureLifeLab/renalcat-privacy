@@ -24,9 +24,27 @@
       .contact, .footer { border-color: #38383a; }
       a { color: #45C9B9; }
     }
+
+    .langs { display: flex; flex-wrap: wrap; gap: 0.4rem 0.6rem; justify-content: center; margin: 0 0 1.5rem; font-size: 0.85rem; }
+    .langs a { color: #6e6e73; text-decoration: none; }
+    .langs a:hover { color: #0F766D; text-decoration: underline; }
+    .langs span.cur { color: #0F766D; font-weight: 600; }
+    @media (prefers-color-scheme: dark) { .langs a { color: #a1a1a6; } .langs a:hover { color: #45C9B9; } .langs span.cur { color: #45C9B9; } }
   </style>
+  <script>
+    (function () {
+      try {
+        var l = (navigator.language || 'en').toLowerCase().split('-')[0];
+        var map = { de: 'de', fr: 'fr', ja: 'ja', ko: 'ko', ar: 'ar', es: 'es', pt: 'pt-BR' };
+        if (map[l] && !/[?&]lang=/.test(location.search)) {
+          location.replace('privacy-policy-' + map[l] + '.html');
+        }
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
+  <nav class="langs" aria-label="Language"><a href="privacy-policy-zh-Hans.html" lang="zh-Hans">简体中文</a> · <span class="cur" aria-current="page">中文 · English</span> · <a href="privacy-policy-de.html" lang="de">Deutsch</a> · <a href="privacy-policy-fr.html" lang="fr">Français</a> · <a href="privacy-policy-ja.html" lang="ja">日本語</a> · <a href="privacy-policy-ko.html" lang="ko">한국어</a> · <a href="privacy-policy-ar.html" lang="ar">العربية</a> · <a href="privacy-policy-es.html" lang="es">Español</a> · <a href="privacy-policy-pt-BR.html" lang="pt-BR">Português</a></nav>
   <h1>PurrKeep 隐私政策</h1>
   <h2>PurrKeep Privacy Policy</h2>
   <p><strong>生效日期：</strong>2026年12月23日</p>
